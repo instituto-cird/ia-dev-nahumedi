@@ -58,3 +58,12 @@ Al cerrar cada laboratorio se completa una fila. Al final del programa, cada par
 | Lab 2 | | | | |
 | Lab 3 | | | | |
 | Lab 4 | | | | |
+### Mi hipótesis antes de pedir
+¿qué supuesto creen que va a agregar un agente si le piden «agrega reembolsos parciales» sin más?
+- Si le pido «agrega reembolsos parciales» sin darle contexto, el agente seguro pondra un monto cualquiera ya sea menor o igual al monto total o hara reembolsos a los que ya habian recibido su reembolso.
+- Se utilizó IA para redactar el borrador de docs/spec/criterios_reembolso.md; durante la redacción se revisó cada punto para validar que cumpliera la consigna y no introdujera supuestos no aprobados.
+### Una cosa que el agente no verificó (o que entendió distinto).
+- no encontre diferencias en el tema conceptual solo que no menciono el AMOUNT_EXCEEDS_BALANCE en el punto 1 donde habla de rechazar montos superiores al saldo disponible para reemboloso
+- desde mi punto de vista creo que tenia que poner los montos que se podian utilizar o de quienes podian o tenian permitidos pedir el reembolso
+### Cuántas diferencias hubo y qué se cambió en los criterios por eso.
+- Hasta el momento encontre 2 diferencias entre mi criterio y lo que me explico el agent.md 
